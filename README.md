@@ -1,34 +1,36 @@
-# Günlüğüm
+# Günlüğüm ("My Journal")
 
-Ruh haline göre sayfa açan, Apple Pencil ile yazmaya uygun kişisel günlük uygulaması. Fiziksel defter tutmaya üşenenler için. iPad ana ekranına eklenince uygulama gibi açılır.
+A personal journal web app for handwriting on an iPad with Apple Pencil. It opens a page based on your mood, and it installs to the iPad Home Screen so it behaves like a native app. Built for people who can't be bothered to keep a paper notebook.
 
-**Canlı site:** https://egemencelee.github.io/gunluk/
+**Live site:** https://egemencelee.github.io/gunluk/
 
-## Nasıl çalışır?
+> The app's interface and questions are in Turkish.
 
-Uygulamayı açınca "Bugün kendini nasıl hissediyorsun?" sorusu gelir. Seçtiğin ruh haline göre renkli bir sayfa açılır ve o güne özel 3 soru sorar. Sayfanın üstüne Apple Pencil ile elle yazılır, çizilir.
+## How it works
 
-- **5 ruh hali:** Neşe, Üzüntü, Öfke, Kaygı, Sıkkınlık. Her birinin kendi rengi ve 7 soruluk havuzu var.
-- **Happy Tracklist:** 7 kategoride günlük yapılanlar. Noktalara dokununca renk seçilir, her satırın yanında not satırı vardır.
-- **Müzik kutusu, bilet alanları, gittiğim yerler, 3 fotoğraf alanı** ve geniş bir serbest alan.
-- **Araçlar:** kalem, vurgulayıcı, silgi, geri al. Apple Pencil çizer, parmakla çizim ayrıca açılır.
-- **Sticker'lar:** kirpi, sosis köpek ve diğer tatlı şeyler.
-- Önceki günlere geri dönülebilir.
+On launch the app asks "How are you feeling today?" (*Bugün kendini nasıl hissediyorsun?*). Your choice opens a page in that mood's color with 3 reflection questions for the day. You write and draw on top of the page with Apple Pencil.
 
-## Gizlilik
+- **5 moods:** Joy, Sadness, Anger, Anxiety, and Weariness. Each has its own color and a pool of 7 questions; 3 are picked at random each new day.
+- **Happy Tracklist:** daily habits in 7 categories. Tap a dot to paint it in a color, with a dotted note line next to every item.
+- **Music box, ticket fields, places visited, 3 photo slots,** and a large free area.
+- **Tools:** pen, highlighter, eraser, undo. Apple Pencil draws by default; finger drawing is a toggle.
+- **Stickers:** hedgehogs, dachshunds, and other cute things.
+- Browse and reopen previous days.
 
-Yazılanlar, çizimler ve fotoğraflar hiçbir sunucuya gönderilmez, hepsi cihazın tarayıcısında (IndexedDB) saklanır. Bu depoda yalnızca uygulamanın boş hali bulunur.
+## Privacy
 
-## iPad'e kurulum
+Nothing you write, draw, or add as a photo is sent to a server. Everything is stored in the browser on your device (IndexedDB). This repository contains only the empty app.
 
-1. Siteyi **Safari**'de aç.
-2. Paylaş → **Ana Ekrana Ekle**.
-3. Bundan sonra hep ana ekrandaki ikondan aç.
+## Install on iPad
 
-## Nasıl geliştirildi?
+1. Open the site in **Safari**.
+2. Tap Share, then **Add to Home Screen**.
+3. From then on, always open it from the Home Screen icon.
 
-Fikir, ruh halleri, sorular, kategoriler ve tasarım kararları bana ait. Kod, yapay zeka (Claude) ile birlikte geliştirildi. Sticker görselleri internetten alınan fotoğraflardan hazırlandı, kişisel kullanım içindir.
+## How it was built
 
-## Teknik
+The idea, moods, questions, and design decisions are mine. The code was written together with an AI assistant (Claude). The sticker images were prepared from photos found online and are for personal use.
 
-Tek dosyalık (`index.html`) saf JavaScript uygulaması, kütüphane yok. Dosyalar: `index.html`, `manifest.webmanifest`, `sw.js` (çevrimdışı önbellek), `icon-*.png`, `og.png` (paylaşım kapağı).
+## Technical notes
+
+A single-file (`index.html`) vanilla JavaScript app with no libraries. Files: `index.html`, `manifest.webmanifest`, `sw.js` (offline cache), `icon-*.png`, and `og.png` (share cover).
